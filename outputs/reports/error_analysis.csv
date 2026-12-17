@@ -1,0 +1,9 @@
+path,true,predicted,target_confidence,plot
+testing\hello ISRO.Audio from Atharvfatale(6).wav.7134baus.ingestion-7dbb748c94-9bcpd.s18.wav,Hello ISRO,Noise,0.1421290785074234,outputs\plots\error_00.png
+testing\hello ISRO.Audio from Atharvfatale(7).wav.71348jco.ingestion-7dbb748c94-gn4kr.s7.wav,Hello ISRO,Unknown,0.07028118520975113,outputs\plots\error_01.png
+testing\noise.Audio from Atharvfatale.wav.7134b3f0.ingestion-7dbb748c94-8bkhc.wav,Noise,Hello ISRO,0.8945105075836182,outputs\plots\error_02.png
+testing\noise.orig_test.Neighbor_7.wav.54000.wav.1ncroai4.ingestion-675cdb5cc7-8nx9w.json.7136b6ru.ingestion-7dbb748c94-8bkhc.wav,Noise,Unknown,0.003458283143118024,outputs\plots\error_03.png
+testing\noise.orig_test.Typing_1.wav.129000.wav.1ncroakk.ingestion-675cdb5cc7-q6zp6.json.7136b77c.ingestion-7dbb748c94-9bcpd.wav,Noise,Unknown,0.15608397126197815,outputs\plots\error_04.png
+testing\noise.orig_test.Typing_1.wav.20000.wav.1ncroakj.ingestion-675cdb5cc7-tncpl.json.7136b6or.ingestion-7dbb748c94-gn4kr.wav,Noise,Unknown,0.0006548353703692555,outputs\plots\error_05.png
+testing\noise.orig_train.AirportAnnouncements_7.wav.24000.wav.1ncrob21.ingestion-675cdb5cc7-8nx9w.json.7136bfa9.ingestion-7dbb748c94-8bkhc.wav,Noise,Unknown,5.023909579904284e-06,outputs\plots\error_06.png
+testing\noise.orig_train.Babble_4.wav.1000.wav.1ncrob5v.ingestion-675cdb5cc7-tncpl.json.7136bgv4.ingestion-7dbb748c94-gn4kr.wav,Noise,Hello ISRO,0.47461023926734924,outputs\plots\error_07.png

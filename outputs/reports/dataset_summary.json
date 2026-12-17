@@ -1,0 +1,31 @@
+{
+  "samples": 1934,
+  "by_split_and_class": {
+    "Hello ISRO": {
+      "test": 82,
+      "train": 406
+    },
+    "Noise": {
+      "test": 149,
+      "train": 579
+    },
+    "Unknown": {
+      "test": 153,
+      "train": 565
+    }
+  },
+  "sample_rates": {
+    "16000": 1934
+  },
+  "channels": {
+    "1": 1934
+  },
+  "duration_seconds": {
+    "min": 0.84675,
+    "median": 1.0,
+    "max": 62.1535
+  },
+  "issues": 0,
+  "exact_duplicate_rows": 0,
+  "cross_split_duplicate_rows": 0
+}

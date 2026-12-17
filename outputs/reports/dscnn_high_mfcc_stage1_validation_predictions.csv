@@ -1,0 +1,234 @@
+path,true,pred,target_probability
+training\noise.orig_train.Bus_1.wav.228000.wav.1ncrob9l.ingestion-675cdb5cc7-8nx9w.json.7136bm1i.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0029133696
+training\hello ISRO.hello_isro_female_123.wav.71367j9s.ingestion-7dbb748c94-9bcpd.wav,0,0,0.98095196
+training\unknown.9be15e93_nohash_4.wav.1ncrnjnc.ingestion-675cdb5cc7-tncpl.json.7136dtr4.ingestion-7dbb748c94-9bcpd.wav,1,1,5.717909e-05
+training\unknown.b46e8153_nohash_0.wav.1ncrnqa6.ingestion-675cdb5cc7-tncpl.json.7136g0ju.ingestion-7dbb748c94-9bcpd.wav,1,2,0.0010402522
+training\unknown.14587ff0_nohash_1.wav.1ncrnov4.ingestion-675cdb5cc7-8nx9w.json.7136end4.ingestion-7dbb748c94-9bcpd.wav,1,1,0.0013748336
+training\noise.orig_train.WasherDryer_3.wav.89000.wav.1ncrodir.ingestion-675cdb5cc7-tncpl.json.7136d19p.ingestion-7dbb748c94-8bkhc.wav,2,2,3.6789777e-05
+training\hello ISRO.Audio from Atharvfatale(2).wav.7134b3v6.ingestion-7dbb748c94-8bkhc.s16.wav,0,0,0.99899405
+training\hello ISRO.Audio from Atharvfatale(6).wav.7134baus.ingestion-7dbb748c94-9bcpd.s14.wav,0,0,0.7420715
+training\hello ISRO.hello_isro_male_198.wav.71369j94.ingestion-7dbb748c94-9bcpd.wav,0,0,0.99953485
+training\hello ISRO.hello_isro_female_154.wav.713686fe.ingestion-7dbb748c94-8bkhc.wav,0,0,0.9980817
+training\hello ISRO.hello_isro_male_102.wav.713696ao.ingestion-7dbb748c94-gn4kr.wav,0,0,0.9933601
+training\noise.orig_test.Munching_8.wav.13000.wav.1ncro575.ingestion-675cdb5cc7-q6zp6.json.7136b47j.ingestion-7dbb748c94-9bcpd.wav,2,2,0.003058486
+training\hello ISRO.hello_isro_male_150.wav.71369bg9.ingestion-7dbb748c94-9bcpd.wav,0,0,0.99996877
+training\unknown.cce7416f_nohash_4.wav.1ncrnpt7.ingestion-675cdb5cc7-8nx9w.json.7136g7pk.ingestion-7dbb748c94-9bcpd.wav,1,1,0.00040920245
+training\hello ISRO.Audio from Atharvfatale(4).wav.7134bdb5.ingestion-7dbb748c94-9bcpd.s19.wav,0,0,0.99118024
+training\unknown.8281a2a8_nohash_3.wav.1ncrnp0c.ingestion-675cdb5cc7-tncpl.json.7136elvs.ingestion-7dbb748c94-8bkhc.wav,1,1,0.0013896535
+training\noise.orig_train.Typing_9.wav.36000.wav.1ncroctq.ingestion-675cdb5cc7-q6zp6.json.7136crnn.ingestion-7dbb748c94-gn4kr.wav,2,2,9.944564e-05
+training\noise.orig_train.Field_1.wav.125000.wav.1ncrobnl.ingestion-675cdb5cc7-8nx9w.json.7136c05u.ingestion-7dbb748c94-gn4kr.wav,2,2,0.0032406722
+training\noise.dude_miaowing.wav.30000.wav.1ncro44h.ingestion-675cdb5cc7-8nx9w.json.7136alvv.ingestion-7dbb748c94-8bkhc.wav,2,2,0.021740818
+training\unknown.fbdc07bb_nohash_0.wav.1ncrnqig.ingestion-675cdb5cc7-8nx9w.json.7136ghvf.ingestion-7dbb748c94-gn4kr.wav,1,1,0.0014658688
+training\unknown.99b05bcf_nohash_1.wav.1ncrnko8.ingestion-675cdb5cc7-q6zp6.json.7136ebb7.ingestion-7dbb748c94-8bkhc.wav,1,1,0.17431025
+training\hello ISRO.hello_isro_male_250.wav.71369lrt.ingestion-7dbb748c94-9bcpd.wav,0,0,0.9988539
+training\hello ISRO.Audio from Atharvfatale(7).wav.71348jco.ingestion-7dbb748c94-gn4kr.s4.wav,0,1,0.021183262
+training\hello ISRO.hello_isro_female_102.wav.71366u31.ingestion-7dbb748c94-8bkhc.wav,0,0,0.99742496
+training\hello ISRO.Audio from Atharvfatale(4).wav.7134bdb5.ingestion-7dbb748c94-9bcpd.s17.wav,0,0,0.85141516
+training\hello ISRO.Audio from Atharvfatale(3).wav.7134b3gu.ingestion-7dbb748c94-9bcpd.s4.wav,0,0,0.6540124
+training\noise.orig_test.Neighbor_4.wav.9000.wav.1ncroafg.ingestion-675cdb5cc7-8nx9w.json.7136b4je.ingestion-7dbb748c94-8bkhc.wav,2,2,0.104851395
+training\noise.orig_test.Babble_4.wav.70000.wav.1ncro4r8.ingestion-675cdb5cc7-8nx9w.json.7136b115.ingestion-7dbb748c94-8bkhc.wav,2,2,0.1718405
+training\noise.orig_train.Restaurant_1.wav.58000.wav.1ncrocdg.ingestion-675cdb5cc7-q6zp6.json.7136chab.ingestion-7dbb748c94-9bcpd.wav,2,2,0.0006654445
+training\unknown.40b60ae9_nohash_1.wav.1ncrnk54.ingestion-675cdb5cc7-8nx9w.json.7136e4sg.ingestion-7dbb748c94-9bcpd.wav,1,1,0.016938858
+training\hello ISRO.hello_isro_male_104.wav.7136969k.ingestion-7dbb748c94-8bkhc.wav,0,0,0.99986637
+training\noise.orig_train.WasherDryer_2.wav.96000.wav.1ncrodnh.ingestion-675cdb5cc7-tncpl.json.7136d0s1.ingestion-7dbb748c94-9bcpd.wav,2,2,0.0018198468
+training\noise.orig_train.Babble_4.wav.55000.wav.1ncrob5r.ingestion-675cdb5cc7-q6zp6.json.7136bgv7.ingestion-7dbb748c94-8bkhc.wav,2,0,0.8180312
+training\noise.orig_train.Kitchen_1.wav.159000.wav.1ncroc09.ingestion-675cdb5cc7-q6zp6.json.7136c2l7.ingestion-7dbb748c94-9bcpd.wav,2,2,0.29021567
+training\noise.orig_train.Kitchen_1.wav.134000.wav.1ncrobvm.ingestion-675cdb5cc7-tncpl.json.7136c2iv.ingestion-7dbb748c94-gn4kr.wav,2,2,0.0053927833
+training\noise.orig_train.WasherDryer_5.wav.17000.wav.1ncrodp6.ingestion-675cdb5cc7-8nx9w.json.7136d3v3.ingestion-7dbb748c94-9bcpd.wav,2,2,0.005293968
+training\noise.orig_train.Park_1.wav.227000.wav.1ncrocgm.ingestion-675cdb5cc7-8nx9w.json.7136ch7u.ingestion-7dbb748c94-gn4kr.wav,2,2,4.7254172e-05
+training\noise.orig_train.Munching_7.wav.24000.wav.1ncroc68.ingestion-675cdb5cc7-tncpl.json.7136c73u.ingestion-7dbb748c94-9bcpd.wav,2,2,0.023632305
+training\unknown.28e47b1a_nohash_1.wav.1ncrnjv5.ingestion-675cdb5cc7-q6zp6.json.7136e212.ingestion-7dbb748c94-9bcpd.wav,1,1,0.0023185667
+training\unknown.46114b4e_nohash_1.wav.1ncrnp3f.ingestion-675cdb5cc7-tncpl.json.7136erhc.ingestion-7dbb748c94-8bkhc.wav,1,1,0.014910785
+training\noise.orig_train.Park_1.wav.224000.wav.1ncrocnu.ingestion-675cdb5cc7-q6zp6.json.7136ch7k.ingestion-7dbb748c94-9bcpd.wav,2,2,0.00017622327
+training\hello ISRO.hello_isro_male_110.wav.7136997r.ingestion-7dbb748c94-8bkhc.wav,0,0,0.9999664
+training\unknown.4c1aa16d_nohash_0.wav.1ncrnhgd.ingestion-675cdb5cc7-8nx9w.json.7136dpca.ingestion-7dbb748c94-9bcpd.wav,1,1,0.266078
+training\unknown.129c7d8d_nohash_0.wav.1ncrnoac.ingestion-675cdb5cc7-tncpl.json.7136ebm2.ingestion-7dbb748c94-gn4kr.wav,1,1,0.00012099996
+training\noise.orig_train.NeighborSpeaking_9.wav.254000.wav.1ncrocne.ingestion-675cdb5cc7-tncpl.json.7136cceq.ingestion-7dbb748c94-9bcpd.wav,2,1,0.3140138
+training\hello ISRO.hello_isro_female_203.wav.71368mth.ingestion-7dbb748c94-9bcpd.wav,0,0,0.99970454
+training\unknown.b7e9f841_nohash_1.wav.1ncrnphd.ingestion-675cdb5cc7-tncpl.json.7136fk9e.ingestion-7dbb748c94-8bkhc.wav,1,1,0.0572506
+training\noise.orig_train.Typing_1.wav.11000.wav.1ncrocsp.ingestion-675cdb5cc7-q6zp6.json.7136cpnq.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0008410114
+training\hello ISRO.hello_isro_female_051.wav.71365p9p.ingestion-7dbb748c94-gn4kr.wav,0,0,0.99787116
+training\noise.exercise_bike.wav.51000.wav.1ncro4b5.ingestion-675cdb5cc7-8nx9w.json.7136aon9.ingestion-7dbb748c94-9bcpd.wav,2,2,0.0025213724
+training\noise.orig_train.CafeTeria_1.wav.47000.wav.1ncrobcj.ingestion-675cdb5cc7-tncpl.json.7136bms0.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0071958816
+training\unknown.18e910f4_nohash_1.wav.1ncrnjqu.ingestion-675cdb5cc7-tncpl.json.7136duha.ingestion-7dbb748c94-8bkhc.wav,1,1,0.009770085
+training\unknown.d264f7b6_nohash_0.wav.1ncrnq5q.ingestion-675cdb5cc7-8nx9w.json.7136gb47.ingestion-7dbb748c94-9bcpd.wav,1,1,0.0014936883
+training\noise.orig_train.Square_1.wav.86000.wav.1ncrod5j.ingestion-675cdb5cc7-q6zp6.json.7136clhj.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0009847454
+training\noise.orig_train.Square_1.wav.14000.wav.1ncrocec.ingestion-675cdb5cc7-tncpl.json.7136ckvm.ingestion-7dbb748c94-9bcpd.wav,2,2,0.003483945
+training\noise.orig_train.Hallway_1.wav.187000.wav.1ncrobtb.ingestion-675cdb5cc7-q6zp6.json.7136c24p.ingestion-7dbb748c94-9bcpd.wav,2,2,0.012411201
+training\unknown.6aafb34f_nohash_1.wav.1ncrnjb2.ingestion-675cdb5cc7-8nx9w.json.7136ds2n.ingestion-7dbb748c94-gn4kr.wav,1,1,0.15850386
+training\unknown.d21fd169_nohash_1.wav.1ncrnprc.ingestion-675cdb5cc7-8nx9w.json.7136g9re.ingestion-7dbb748c94-8bkhc.wav,1,1,0.00090290257
+training\unknown.2c6d3924_nohash_2.wav.1ncrnqu6.ingestion-675cdb5cc7-q6zp6.json.7136do08.ingestion-7dbb748c94-8bkhc.wav,1,1,0.0008016502
+training\noise.orig_train.Car_1.wav.267000.wav.1ncrobja.ingestion-675cdb5cc7-q6zp6.json.7136bq1s.ingestion-7dbb748c94-9bcpd.wav,2,2,0.00041908503
+training\noise.orig_train.NeighborSpeaking_6.wav.57000.wav.1ncrocj7.ingestion-675cdb5cc7-8nx9w.json.7136caet.ingestion-7dbb748c94-gn4kr.wav,2,2,0.11395997
+training\noise.orig_train.Car_1.wav.298000.wav.1ncrobjg.ingestion-675cdb5cc7-tncpl.json.7136bq2m.ingestion-7dbb748c94-9bcpd.wav,2,2,0.00073091424
+training\noise.orig_train.Kitchen_1.wav.127000.wav.1ncrobvl.ingestion-675cdb5cc7-tncpl.json.7136c2ik.ingestion-7dbb748c94-gn4kr.wav,2,2,7.930801e-05
+training\noise.orig_train.CopyMachine_10.wav.117000.wav.1ncrobo6.ingestion-675cdb5cc7-tncpl.json.7136buqp.ingestion-7dbb748c94-8bkhc.wav,2,2,0.04256402
+training\unknown.c5a1e46c_nohash_1.wav.1ncrnq4d.ingestion-675cdb5cc7-8nx9w.json.7136g64d.ingestion-7dbb748c94-9bcpd.wav,1,1,2.6936485e-05
+training\unknown.220ee1ef_nohash_0.wav.1ncrnocc.ingestion-675cdb5cc7-tncpl.json.7136ec14.ingestion-7dbb748c94-gn4kr.wav,1,1,0.09836
+training\unknown.2a0b413e_nohash_1.wav.1ncrnqj8.ingestion-675cdb5cc7-tncpl.json.7136dnkh.ingestion-7dbb748c94-gn4kr.wav,1,1,0.040204875
+training\unknown.1ecfb537_nohash_3.wav.1ncrnoce.ingestion-675cdb5cc7-tncpl.json.7136dmuq.ingestion-7dbb748c94-8bkhc.wav,1,1,0.00039072835
+training\noise.orig_train.VacuumCleaner_8.wav.123000.wav.1ncrodg4.ingestion-675cdb5cc7-tncpl.json.7136cvbu.ingestion-7dbb748c94-9bcpd.wav,2,2,9.478026e-05
+training\unknown.5c39594f_nohash_0.wav.1ncrnit1.ingestion-675cdb5cc7-q6zp6.json.7136dqh1.ingestion-7dbb748c94-9bcpd.wav,1,1,0.018900812
+training\unknown.bab36420_nohash_2.wav.1ncrnpne.ingestion-675cdb5cc7-8nx9w.json.7136g43c.ingestion-7dbb748c94-gn4kr.wav,1,1,0.00016817107
+training\unknown.0717b9f6_nohash_3.wav.1ncrnom9.ingestion-675cdb5cc7-q6zp6.json.7136ef2d.ingestion-7dbb748c94-8bkhc.wav,1,1,6.065676e-05
+training\noise.orig_train.AirportAnnouncements_10.wav.6000.wav.1ncrob2p.ingestion-675cdb5cc7-q6zp6.json.7136bfdd.ingestion-7dbb748c94-gn4kr.wav,2,2,0.00017661043
+training\unknown.b9f46737_nohash_1.wav.1ncrnpjr.ingestion-675cdb5cc7-tncpl.json.7136foih.ingestion-7dbb748c94-9bcpd.wav,1,1,0.040057577
+training\unknown.9151f184_nohash_3.wav.1ncrnoup.ingestion-675cdb5cc7-8nx9w.json.7136emip.ingestion-7dbb748c94-8bkhc.wav,1,1,0.00014216604
+training\noise.orig_train.WasherDryer_2.wav.211000.wav.1ncroe2e.ingestion-675cdb5cc7-8nx9w.json.7136d12m.ingestion-7dbb748c94-9bcpd.wav,2,2,0.00063469517
+training\noise.orig_train.WasherDryer_6.wav.19000.wav.1ncroe1q.ingestion-675cdb5cc7-tncpl.json.7136d47j.ingestion-7dbb748c94-9bcpd.wav,2,2,0.0044544353
+training\noise.orig_train.Car_1.wav.272000.wav.1ncrobj5.ingestion-675cdb5cc7-8nx9w.json.7136bq22.ingestion-7dbb748c94-gn4kr.wav,2,2,0.0006248564
+training\unknown.f575faf3_nohash_0.wav.1ncrnqq2.ingestion-675cdb5cc7-8nx9w.json.7136gg0q.ingestion-7dbb748c94-gn4kr.wav,1,1,0.02641839
+training\unknown.050170cb_nohash_1.wav.1ncrnp3m.ingestion-675cdb5cc7-q6zp6.json.7136ephr.ingestion-7dbb748c94-9bcpd.wav,1,1,8.162768e-05
+training\unknown.2e75d37a_nohash_0.wav.1ncrnqk6.ingestion-675cdb5cc7-tncpl.json.7136dnsl.ingestion-7dbb748c94-9bcpd.wav,1,1,0.00022161451
+training\unknown.4c432947_nohash_1.wav.1ncrnhiv.ingestion-675cdb5cc7-q6zp6.json.7136dq3e.ingestion-7dbb748c94-9bcpd.wav,1,1,0.002722916
+training\unknown.81dc4a94_nohash_0.wav.1ncrnk8q.ingestion-675cdb5cc7-8nx9w.json.7136e6nf.ingestion-7dbb748c94-8bkhc.wav,1,1,1.8871395e-05
+training\unknown.e882abb2_nohash_0.wav.1ncrnq15.ingestion-675cdb5cc7-8nx9w.json.7136gdgf.ingestion-7dbb748c94-gn4kr.wav,1,1,0.079113275
+training\hello ISRO.hello_isro_female_116.wav.713674qa.ingestion-7dbb748c94-9bcpd.wav,0,0,0.9981035
+training\noise.white_noise.wav.14000.wav.1ncroe47.ingestion-675cdb5cc7-q6zp6.json.7136d6tk.ingestion-7dbb748c94-9bcpd.wav,2,2,1.9604158e-05
+training\hello ISRO.hello_isro_female_028.wav.7136527e.ingestion-7dbb748c94-gn4kr.wav,0,0,0.9962036
+training\unknown.779de043_nohash_3.wav.1ncrnomm.ingestion-675cdb5cc7-8nx9w.json.7136ei1u.ingestion-7dbb748c94-9bcpd.wav,1,1,0.0018433001
+training\unknown.aac5b7c1_nohash_0.wav.1ncrnphb.ingestion-675cdb5cc7-8nx9w.json.7136f704.ingestion-7dbb748c94-9bcpd.wav,1,1,0.008875984
+training\unknown.6ef76186_nohash_2.wav.1ncrnjg9.ingestion-675cdb5cc7-8nx9w.json.7136ds5i.ingestion-7dbb748c94-8bkhc.wav,1,1,0.0021859219
+training\unknown.caa7feaf_nohash_0.wav.1ncrnqf7.ingestion-675cdb5cc7-tncpl.json.7136g8ek.ingestion-7dbb748c94-gn4kr.wav,1,1,0.0015499792
+training\hello ISRO.hello_isro_male_052.wav.7136917q.ingestion-7dbb748c94-9bcpd.wav,0,0,0.9992175
+training\unknown.2c6446f7_nohash_1.wav.1ncrnr2d.ingestion-675cdb5cc7-tncpl.json.7136dni6.ingestion-7dbb748c94-9bcpd.wav,1,1,0.053481486
+training\noise.orig_train.AirConditioner_9.wav.14000.wav.1ncroaqg.ingestion-675cdb5cc7-tncpl.json.7136bbas.ingestion-7dbb748c94-gn4kr.wav,2,2,0.00053940923
+training\noise.orig_train.AirportAnnouncement_11.wav.28000.wav.1ncroatj.ingestion-675cdb5cc7-tncpl.json.7136bbmf.ingestion-7dbb748c94-9bcpd.wav,2,2,0.03876127
+training\noise.orig_train.AirportAnnouncements_2.wav.125000.wav.1ncroata.ingestion-675cdb5cc7-q6zp6.json.7136bde1.ingestion-7dbb748c94-gn4kr.wav,2,2,0.0051397667
+training\unknown.742d6431_nohash_0.wav.1ncrnonc.ingestion-675cdb5cc7-8nx9w.json.7136efbp.ingestion-7dbb748c94-8bkhc.wav,1,1,0.0035768943
+training\noise.orig_train.Hallway_1.wav.52000.wav.1ncrobu1.ingestion-675cdb5cc7-8nx9w.json.7136c16g.ingestion-7dbb748c94-gn4kr.wav,2,2,0.0021252693
+training\unknown.779de043_nohash_1.wav.1ncrnonj.ingestion-675cdb5cc7-8nx9w.json.7136ehsp.ingestion-7dbb748c94-9bcpd.wav,1,1,0.008563444
+training\noise.orig_train.VacuumCleaner_5.wav.19000.wav.1ncrodrb.ingestion-675cdb5cc7-tncpl.json.7136cuqv.ingestion-7dbb748c94-8bkhc.wav,2,2,0.00093428715
+training\hello ISRO.hello_isro_female_182.wav.71368hrg.ingestion-7dbb748c94-9bcpd.wav,0,0,0.9987632
+training\hello ISRO.hello_isro_male_120.wav.713699ji.ingestion-7dbb748c94-gn4kr.wav,0,0,0.99550277
+training\unknown.6cf5459b_nohash_0.wav.1ncrnjeh.ingestion-675cdb5cc7-8nx9w.json.7136ds3a.ingestion-7dbb748c94-gn4kr.wav,1,1,0.024897024
+training\unknown.5a98d407_nohash_0.wav.1ncrniil.ingestion-675cdb5cc7-q6zp6.json.7136dq7u.ingestion-7dbb748c94-8bkhc.wav,1,1,0.02923332
+training\hello ISRO.hello_isro_female_157.wav.713686g4.ingestion-7dbb748c94-8bkhc.wav,0,0,0.99995387
+training\noise.orig_test.Babble_4.wav.2000.wav.1ncro4pc.ingestion-675cdb5cc7-tncpl.json.7136b0u0.ingestion-7dbb748c94-gn4kr.wav,2,2,0.28567347
+training\noise.orig_train.Metro_1.wav.219000.wav.1ncroc83.ingestion-675cdb5cc7-q6zp6.json.7136c4i0.ingestion-7dbb748c94-9bcpd.wav,2,2,0.0024807956
+training\noise.orig_train.CopyMachine_5.wav.5000.wav.1ncrobmb.ingestion-675cdb5cc7-q6zp6.json.7136bs53.ingestion-7dbb748c94-gn4kr.wav,2,2,0.00013777979
+training\unknown.978240e1_nohash_2.wav.1ncrnp6f.ingestion-675cdb5cc7-8nx9w.json.7136eupl.ingestion-7dbb748c94-gn4kr.wav,1,1,0.00013718527
+training\noise.orig_train.SqueakyChair_7.wav.20000.wav.1ncrodt8.ingestion-675cdb5cc7-q6zp6.json.7136cnoh.ingestion-7dbb748c94-8bkhc.wav,2,1,0.0007893022
+training\unknown.dabf67d9_nohash_2.wav.1ncrnqof.ingestion-675cdb5cc7-tncpl.json.7136gbhs.ingestion-7dbb748c94-gn4kr.wav,1,1,0.0002962298
+training\noise.orig_train.CopyMachine_10.wav.211000.wav.1ncrobn1.ingestion-675cdb5cc7-q6zp6.json.7136bt5t.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0013005404
+training\unknown.e5d2e09d_nohash_1.wav.1ncrnqdd.ingestion-675cdb5cc7-tncpl.json.7136gc57.ingestion-7dbb748c94-gn4kr.wav,1,1,0.051282655
+training\hello ISRO.hello_isro_female_247.wav.71368qu2.ingestion-7dbb748c94-9bcpd.wav,0,0,0.9984333
+training\hello ISRO.Audio from Atharvfatale(2).wav.7134b3v6.ingestion-7dbb748c94-8bkhc.s6.wav,0,0,0.9912606
+training\unknown.c678e0b3_nohash_1.wav.1ncrnq0r.ingestion-675cdb5cc7-tncpl.json.7136g8e4.ingestion-7dbb748c94-9bcpd.wav,1,2,0.0004516968
+training\hello ISRO.hello_isro_male_133.wav.713699pc.ingestion-7dbb748c94-9bcpd.wav,0,0,0.99994946
+training\unknown.ad89eb1e_nohash_1.wav.1ncrnpn1.ingestion-675cdb5cc7-q6zp6.json.7136fhrr.ingestion-7dbb748c94-gn4kr.wav,1,1,0.0012038782
+training\noise.orig_train.Office_1.wav.242000.wav.1ncrocss.ingestion-675cdb5cc7-8nx9w.json.7136cf65.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0005813076
+training\noise.orig_train.Restaurant_1.wav.246000.wav.1ncrod5h.ingestion-675cdb5cc7-q6zp6.json.7136chdl.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0005375368
+training\noise.orig_test.Babble_1.wav.47000.wav.1ncro4c4.ingestion-675cdb5cc7-q6zp6.json.7136b0sr.ingestion-7dbb748c94-8bkhc.wav,2,2,0.00091163826
+training\hello ISRO.hello_isro_female_058.wav.71365on9.ingestion-7dbb748c94-gn4kr.wav,0,0,0.99826944
+training\hello ISRO.Audio from Atharvfatale(4).wav.7134bdb5.ingestion-7dbb748c94-9bcpd.s22.wav,0,2,0.23519045
+training\hello ISRO.Audio from Atharvfatale(7).wav.71348jco.ingestion-7dbb748c94-gn4kr.s1.wav,0,0,0.9983815
+training\noise.orig_train.Babble_1.wav.22000.wav.1ncrob33.ingestion-675cdb5cc7-q6zp6.json.7136bfgc.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0069667976
+training\hello ISRO.Audio from Atharvfatale(5).wav.7134b7ki.ingestion-7dbb748c94-gn4kr.s16.wav,0,0,0.45031205
+training\unknown.879a2b38_nohash_1.wav.1ncrnoo7.ingestion-675cdb5cc7-tncpl.json.7136ei2g.ingestion-7dbb748c94-gn4kr.wav,1,1,0.012579845
+training\noise.orig_test.ShuttingDoor_6.wav.3000.wav.1ncroakg.ingestion-675cdb5cc7-8nx9w.json.7136b6uj.ingestion-7dbb748c94-gn4kr.wav,2,2,0.04023955
+training\unknown.94de6a6a_nohash_0.wav.1ncrnkmt.ingestion-675cdb5cc7-8nx9w.json.7136e8l0.ingestion-7dbb748c94-8bkhc.wav,1,1,0.0138188945
+training\noise.orig_test.ShuttingDoor_1.wav.21000.wav.1ncroair.ingestion-675cdb5cc7-tncpl.json.7136b74i.ingestion-7dbb748c94-gn4kr.wav,2,2,0.01671058
+training\noise.orig_test.AirConditioner_6.wav.21000.wav.1ncro4cl.ingestion-675cdb5cc7-q6zp6.json.7136au5e.ingestion-7dbb748c94-gn4kr.wav,2,2,0.0008001353
+training\hello ISRO.hello_isro_male_021.wav.71368tkq.ingestion-7dbb748c94-gn4kr.wav,0,0,0.99789196
+training\noise.orig_train.Field_1.wav.42000.wav.1ncrobmo.ingestion-675cdb5cc7-q6zp6.json.7136bvab.ingestion-7dbb748c94-9bcpd.wav,2,2,0.005749692
+training\hello ISRO.Audio from Atharvfatale(4).wav.7134bdb5.ingestion-7dbb748c94-9bcpd.s4.wav,0,0,0.61649024
+training\unknown.2a1f4853_nohash_0.wav.1ncrnqn9.ingestion-675cdb5cc7-tncpl.json.7136dn78.ingestion-7dbb748c94-8bkhc.wav,1,0,0.5864235
+training\noise.orig_train.Bus_1.wav.44000.wav.1ncrobd9.ingestion-675cdb5cc7-q6zp6.json.7136bkeh.ingestion-7dbb748c94-9bcpd.wav,2,2,0.0032688857
+training\unknown.34e8c726_nohash_0.wav.1ncrnk1t.ingestion-675cdb5cc7-q6zp6.json.7136e23b.ingestion-7dbb748c94-8bkhc.wav,1,1,0.1737762
+training\unknown.0ba018fc_nohash_1.wav.1ncrnhcf.ingestion-675cdb5cc7-tncpl.json.7136dm3k.ingestion-7dbb748c94-gn4kr.wav,1,1,0.056339618
+training\noise.orig_train.WasherDryer_2.wav.29000.wav.1ncroe11.ingestion-675cdb5cc7-q6zp6.json.7136d02s.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0012396562
+training\unknown.5c8af87a_nohash_4.wav.1ncrnisq.ingestion-675cdb5cc7-q6zp6.json.7136dqf9.ingestion-7dbb748c94-8bkhc.wav,1,1,0.07059997
+training\noise.orig_train.Typing_8.wav.81000.wav.1ncrodc9.ingestion-675cdb5cc7-q6zp6.json.7136crke.ingestion-7dbb748c94-9bcpd.wav,2,2,0.02393795
+training\unknown.2aca1e72_nohash_4.wav.1ncrnqnv.ingestion-675cdb5cc7-q6zp6.json.7136dn8l.ingestion-7dbb748c94-9bcpd.wav,1,1,0.002225456
+training\unknown.540d8427_nohash_0.wav.1ncrnol8.ingestion-675cdb5cc7-tncpl.json.7136efbf.ingestion-7dbb748c94-9bcpd.wav,1,1,0.050067045
+training\hello ISRO.hello_isro_male_005.wav.71368rnh.ingestion-7dbb748c94-gn4kr.wav,0,0,0.99922514
+training\unknown.332d33b1_nohash_0.wav.1ncrnoe3.ingestion-675cdb5cc7-tncpl.json.7136ee2d.ingestion-7dbb748c94-gn4kr.wav,1,1,0.005275671
+training\unknown.23da904f_nohash_0.wav.1ncrnjua.ingestion-675cdb5cc7-q6zp6.json.7136dvom.ingestion-7dbb748c94-8bkhc.wav,1,1,5.129248e-06
+training\noise.orig_train.AirConditioner_9.wav.27000.wav.1ncroare.ingestion-675cdb5cc7-8nx9w.json.7136bbcs.ingestion-7dbb748c94-9bcpd.wav,2,2,0.00028057478
+training\noise.orig_train.Metro_1.wav.274000.wav.1ncroc0k.ingestion-675cdb5cc7-q6zp6.json.7136c5b0.ingestion-7dbb748c94-8bkhc.wav,2,2,0.007810211
+training\noise.orig_train.Restaurant_1.wav.256000.wav.1ncroe0m.ingestion-675cdb5cc7-q6zp6.json.7136che0.ingestion-7dbb748c94-9bcpd.wav,2,2,0.0022732718
+training\hello ISRO.hello_isro_female_134.wav.71367iqs.ingestion-7dbb748c94-gn4kr.wav,0,0,0.9987386
+training\unknown.978240e1_nohash_3.wav.1ncrnp99.ingestion-675cdb5cc7-8nx9w.json.7136ev26.ingestion-7dbb748c94-9bcpd.wav,1,1,0.3533435
+training\noise.orig_test.ShuttingDoor_7.wav.6000.wav.1ncroajr.ingestion-675cdb5cc7-q6zp6.json.7136b67n.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0054182466
+training\unknown.c7b4049e_nohash_0.wav.1ncrnpng.ingestion-675cdb5cc7-8nx9w.json.7136g67o.ingestion-7dbb748c94-8bkhc.wav,1,1,0.0313501
+training\hello ISRO.hello_isro_male_044.wav.713691o3.ingestion-7dbb748c94-9bcpd.wav,0,0,0.990531
+training\unknown.91ffb786_nohash_1.wav.1ncrnkkf.ingestion-675cdb5cc7-8nx9w.json.7136e8j2.ingestion-7dbb748c94-8bkhc.wav,1,1,0.0035451225
+training\noise.orig_train.WasherDryer_2.wav.70000.wav.1ncrod5t.ingestion-675cdb5cc7-tncpl.json.7136d0re.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0031407059
+training\hello ISRO.hello_isro_male_048.wav.71369164.ingestion-7dbb748c94-9bcpd.wav,0,0,0.99958223
+training\hello ISRO.hello_isro_male_007.wav.71368rud.ingestion-7dbb748c94-9bcpd.wav,0,0,0.99977905
+training\noise.orig_train.AirportAnnouncements_10.wav.2000.wav.1ncrob2n.ingestion-675cdb5cc7-q6zp6.json.7136bfct.ingestion-7dbb748c94-9bcpd.wav,2,2,7.2216084e-05
+training\noise.orig_train.AirportAnnouncements_5.wav.37000.wav.1ncrob12.ingestion-675cdb5cc7-8nx9w.json.7136bdkb.ingestion-7dbb748c94-gn4kr.wav,2,2,6.170826e-05
+training\unknown.dabf67d9_nohash_1.wav.1ncrnqf9.ingestion-675cdb5cc7-tncpl.json.7136gbhl.ingestion-7dbb748c94-gn4kr.wav,1,1,0.0017240257
+training\noise.orig_train.VacuumCleaner_9.wav.16000.wav.1ncrodpb.ingestion-675cdb5cc7-8nx9w.json.7136cvtd.ingestion-7dbb748c94-gn4kr.wav,2,2,0.00033509269
+training\hello ISRO.hello_isro_male_242.wav.71369l5u.ingestion-7dbb748c94-9bcpd.wav,0,0,0.9999355
+training\unknown.1a892463_nohash_1.wav.1ncrni9a.ingestion-675cdb5cc7-8nx9w.json.7136dmip.ingestion-7dbb748c94-8bkhc.wav,1,1,0.0021869724
+training\hello ISRO.hello_isro_female_083.wav.71366e43.ingestion-7dbb748c94-8bkhc.wav,0,0,0.997813
+training\unknown.32efce64_nohash_0.wav.1ncrnk1p.ingestion-675cdb5cc7-tncpl.json.7136e233.ingestion-7dbb748c94-9bcpd.wav,1,1,0.009249062
+training\noise.orig_train.NeighborSpeaking_6.wav.29000.wav.1ncrod8k.ingestion-675cdb5cc7-8nx9w.json.7136cack.ingestion-7dbb748c94-9bcpd.wav,2,1,0.048452567
+training\noise.orig_test.Typing_2.wav.100000.wav.1ncroao6.ingestion-675cdb5cc7-8nx9w.json.7136b7o8.ingestion-7dbb748c94-8bkhc.wav,2,2,0.00027556426
+training\hello ISRO.hello_isro_male_157.wav.71369dbn.ingestion-7dbb748c94-gn4kr.wav,0,0,0.99900085
+training\hello ISRO.hello_isro_male_228.wav.71369jvm.ingestion-7dbb748c94-gn4kr.wav,0,0,0.999956
+training\unknown.6cf5459b_nohash_1.wav.1ncrnjen.ingestion-675cdb5cc7-q6zp6.json.7136ds3b.ingestion-7dbb748c94-8bkhc.wav,1,1,0.010781283
+training\hello ISRO.Audio from Atharvfatale(6).wav.7134baus.ingestion-7dbb748c94-9bcpd.s2.wav,0,0,0.9971449
+training\noise.orig_train.AirConditioner_3.wav.4000.wav.1ncroaod.ingestion-675cdb5cc7-q6zp6.json.7136b97t.ingestion-7dbb748c94-9bcpd.wav,2,2,4.9965856e-05
+training\noise.orig_train.WasherDryer_3.wav.41000.wav.1ncrod3e.ingestion-675cdb5cc7-8nx9w.json.7136d17t.ingestion-7dbb748c94-9bcpd.wav,2,2,1.5607988e-05
+training\unknown.c245d3d7_nohash_0.wav.1ncrnqks.ingestion-675cdb5cc7-8nx9w.json.7136g644.ingestion-7dbb748c94-gn4kr.wav,1,1,0.0749481
+training\noise.orig_train.Field_1.wav.284000.wav.1ncrobth.ingestion-675cdb5cc7-8nx9w.json.7136c0ts.ingestion-7dbb748c94-9bcpd.wav,2,2,0.002863043
+training\unknown.e9b61425_nohash_1.wav.1ncrnqe8.ingestion-675cdb5cc7-q6zp6.json.7136gc9s.ingestion-7dbb748c94-9bcpd.wav,1,1,0.0697315
+training\noise.orig_train.WasherDryer_2.wav.205000.wav.1ncroe2a.ingestion-675cdb5cc7-tncpl.json.7136d126.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0004942365
+training\unknown.4f558007_nohash_0.wav.1ncrniiq.ingestion-675cdb5cc7-q6zp6.json.7136dqfk.ingestion-7dbb748c94-9bcpd.wav,1,1,0.015097014
+training\noise.orig_train.Hallway_1.wav.63000.wav.1ncrobtf.ingestion-675cdb5cc7-tncpl.json.7136c16p.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0013517238
+training\hello ISRO.hello_isro_male_086.wav.7136942u.ingestion-7dbb748c94-8bkhc.wav,0,0,0.99934524
+training\unknown.ec989d6d_nohash_1.wav.1ncrnq4h.ingestion-675cdb5cc7-8nx9w.json.7136ged1.ingestion-7dbb748c94-9bcpd.wav,1,1,0.00027712312
+training\unknown.fbb56351_nohash_2.wav.1ncrnqcb.ingestion-675cdb5cc7-tncpl.json.7136gich.ingestion-7dbb748c94-8bkhc.wav,1,1,3.9238275e-06
+training\hello ISRO.hello_isro_male_248.wav.71369lqa.ingestion-7dbb748c94-gn4kr.wav,0,0,0.9961402
+training\hello ISRO.hello_isro_male_034.wav.71368usd.ingestion-7dbb748c94-8bkhc.wav,0,0,0.9998758
+training\unknown.a16013b7_nohash_1.wav.1ncrnpd0.ingestion-675cdb5cc7-tncpl.json.7136f3r1.ingestion-7dbb748c94-9bcpd.wav,1,1,0.0037742953
+training\noise.orig_train.WasherDryer_4.wav.9000.wav.1ncrodjj.ingestion-675cdb5cc7-tncpl.json.7136d1eq.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0009586927
+training\unknown.190821dc_nohash_3.wav.1ncrnp2n.ingestion-675cdb5cc7-8nx9w.json.7136es4k.ingestion-7dbb748c94-9bcpd.wav,1,1,0.0018411436
+training\hello ISRO.hello_isro_male_158.wav.71369dcn.ingestion-7dbb748c94-8bkhc.wav,0,0,0.99907804
+training\unknown.7846fd85_nohash_4.wav.1ncrnou1.ingestion-675cdb5cc7-8nx9w.json.7136elv2.ingestion-7dbb748c94-8bkhc.wav,1,1,0.060989346
+training\noise.orig_train.Washing_1.wav.92000.wav.1ncroe3g.ingestion-675cdb5cc7-q6zp6.json.7136d5qh.ingestion-7dbb748c94-9bcpd.wav,2,2,0.0003176204
+training\hello ISRO.hello_isro_male_161.wav.71369cpp.ingestion-7dbb748c94-8bkhc.wav,0,0,0.99986315
+training\noise.orig_train.NeighborSpeaking_10.wav.60000.wav.1ncrocfv.ingestion-675cdb5cc7-tncpl.json.7136ccni.ingestion-7dbb748c94-8bkhc.wav,2,2,0.4363417
+training\unknown.6124b431_nohash_1.wav.1ncrnosa.ingestion-675cdb5cc7-q6zp6.json.7136eke6.ingestion-7dbb748c94-8bkhc.wav,1,1,0.0044035967
+training\noise.orig_train.AirportAnnouncements_5.wav.68000.wav.1ncrob1p.ingestion-675cdb5cc7-8nx9w.json.7136bdsa.ingestion-7dbb748c94-8bkhc.wav,2,2,0.18085232
+training\unknown.333784b7_nohash_4.wav.1ncrnp5k.ingestion-675cdb5cc7-q6zp6.json.7136esh1.ingestion-7dbb748c94-9bcpd.wav,1,1,0.0013387346
+training\hello ISRO.hello_isro_male_178.wav.71369fck.ingestion-7dbb748c94-8bkhc.wav,0,0,0.999331
+training\unknown.b414c653_nohash_2.wav.1ncrnpmo.ingestion-675cdb5cc7-q6zp6.json.7136g3s7.ingestion-7dbb748c94-8bkhc.wav,1,1,0.006281783
+training\hello ISRO.Audio from Atharvfatale(2).wav.7134b3v6.ingestion-7dbb748c94-8bkhc.s5.wav,0,0,0.9983789
+training\unknown.67fcdb05_nohash_0.wav.1ncrnk76.ingestion-675cdb5cc7-q6zp6.json.7136e6bh.ingestion-7dbb748c94-8bkhc.wav,1,1,5.694687e-06
+training\unknown.211ccd2e_nohash_1.wav.1ncrnobf.ingestion-675cdb5cc7-8nx9w.json.7136ebaq.ingestion-7dbb748c94-9bcpd.wav,1,1,0.0005224395
+training\noise.orig_train.AirConditioner_10.wav.6000.wav.1ncroasj.ingestion-675cdb5cc7-q6zp6.json.7136bbhd.ingestion-7dbb748c94-gn4kr.wav,2,2,1.53145e-05
+training\hello ISRO.hello_isro_male_156.wav.71369c6c.ingestion-7dbb748c94-9bcpd.wav,0,0,0.99896
+training\noise.orig_train.NeighborSpeaking_3.wav.54000.wav.1ncroc5u.ingestion-675cdb5cc7-tncpl.json.7136c80a.ingestion-7dbb748c94-8bkhc.wav,2,1,0.04167443
+training\hello ISRO.hello_isro_male_035.wav.71368va7.ingestion-7dbb748c94-9bcpd.wav,0,0,0.99223703
+training\unknown.b00c4c53_nohash_1.wav.1ncrnpg9.ingestion-675cdb5cc7-q6zp6.json.7136fifj.ingestion-7dbb748c94-9bcpd.wav,1,1,0.006329983
+training\hello ISRO.Audio from Atharvfatale(6).wav.7134baus.ingestion-7dbb748c94-9bcpd.s15.wav,0,0,0.8869731
+training\hello ISRO.hello_isro_male_114.wav.713699fk.ingestion-7dbb748c94-gn4kr.wav,0,0,0.9992569
+training\hello ISRO.hello_isro_male_137.wav.71369cir.ingestion-7dbb748c94-8bkhc.wav,0,0,0.99830663
+training\noise.orig_test.Babble_2.wav.29000.wav.1ncro4cf.ingestion-675cdb5cc7-tncpl.json.7136b0sr.ingestion-7dbb748c94-gn4kr.wav,2,2,0.017693358
+training\noise.orig_train.Kitchen_1.wav.283000.wav.1ncroc9o.ingestion-675cdb5cc7-tncpl.json.7136c3o4.ingestion-7dbb748c94-8bkhc.wav,2,2,8.4919275e-06
+training\noise.orig_train.CopyMachine_8.wav.139000.wav.1ncrobl9.ingestion-675cdb5cc7-tncpl.json.7136bsej.ingestion-7dbb748c94-gn4kr.wav,2,2,0.00029067186
+training\noise.orig_train.VacuumCleaner_7.wav.9000.wav.1ncrod8v.ingestion-675cdb5cc7-q6zp6.json.7136cvc0.ingestion-7dbb748c94-8bkhc.wav,2,2,0.00059637066
+training\unknown.27c24504_nohash_1.wav.1ncrnju4.ingestion-675cdb5cc7-8nx9w.json.7136dvd9.ingestion-7dbb748c94-8bkhc.wav,1,1,0.09735309
+training\unknown.be7a5b2d_nohash_4.wav.1ncrnppo.ingestion-675cdb5cc7-tncpl.json.7136g5k0.ingestion-7dbb748c94-9bcpd.wav,1,1,0.081439815
+training\hello ISRO.hello_isro_male_185.wav.71369fcl.ingestion-7dbb748c94-9bcpd.wav,0,0,0.99980146
+training\noise.orig_train.Bus_1.wav.18000.wav.1ncrob7v.ingestion-675cdb5cc7-tncpl.json.7136bkcj.ingestion-7dbb748c94-8bkhc.wav,2,2,0.00060875155
+training\noise.orig_train.AirConditioner_9.wav.11000.wav.1ncroaqe.ingestion-675cdb5cc7-q6zp6.json.7136bba6.ingestion-7dbb748c94-9bcpd.wav,2,2,0.0004187871
+training\hello ISRO.Audio from Atharvfatale(4).wav.7134bdb5.ingestion-7dbb748c94-9bcpd.s20.wav,0,0,0.99328977
+training\hello ISRO.hello_isro_male_026.wav.71368tid.ingestion-7dbb748c94-9bcpd.wav,0,0,0.9997445
+training\unknown.dff327c5_nohash_1.wav.1ncrnq2h.ingestion-675cdb5cc7-tncpl.json.7136gbkb.ingestion-7dbb748c94-9bcpd.wav,1,1,0.00012234002
+training\hello ISRO.hello_isro_female_081.wav.71366e7d.ingestion-7dbb748c94-8bkhc.wav,0,0,0.9883222
+training\noise.orig_train.Car_1.wav.184000.wav.1ncrobir.ingestion-675cdb5cc7-tncpl.json.7136bpup.ingestion-7dbb748c94-9bcpd.wav,2,2,0.0009603039
+training\unknown.64df20d8_nohash_3.wav.1ncrnk68.ingestion-675cdb5cc7-8nx9w.json.7136e4uq.ingestion-7dbb748c94-gn4kr.wav,1,1,7.380011e-05
+training\noise.orig_train.Munching_3.wav.40000.wav.1ncrocdi.ingestion-675cdb5cc7-q6zp6.json.7136c52n.ingestion-7dbb748c94-9bcpd.wav,2,2,0.0011078733
+training\unknown.2927c601_nohash_0.wav.1ncrnoot.ingestion-675cdb5cc7-8nx9w.json.7136ehoq.ingestion-7dbb748c94-9bcpd.wav,1,1,0.16359411
+training\noise.orig_test.AirConditioner_10.wav.4000.wav.1ncro4ck.ingestion-675cdb5cc7-q6zp6.json.7136aubo.ingestion-7dbb748c94-gn4kr.wav,2,2,0.00018554881
+training\unknown.c0445658_nohash_4.wav.1ncrnpn0.ingestion-675cdb5cc7-q6zp6.json.7136g6kq.ingestion-7dbb748c94-8bkhc.wav,1,1,0.0015629707
+training\hello ISRO.hello_isro_female_155.wav.713686fe.ingestion-7dbb748c94-9bcpd.wav,0,0,0.999966
+training\hello ISRO.hello_isro_female_151.wav.713686bi.ingestion-7dbb748c94-gn4kr.wav,0,0,0.9989153
+training\hello ISRO.hello_isro_female_003.wav.713655dm.ingestion-7dbb748c94-8bkhc.wav,0,0,0.99806076
+training\noise.orig_train.Metro_1.wav.65000.wav.1ncrobuu.ingestion-675cdb5cc7-q6zp6.json.7136c4c2.ingestion-7dbb748c94-8bkhc.wav,2,2,0.0031391792
+training\unknown.3efa7ec4_nohash_1.wav.1ncrnhfh.ingestion-675cdb5cc7-tncpl.json.7136dou3.ingestion-7dbb748c94-9bcpd.wav,1,1,0.18420915

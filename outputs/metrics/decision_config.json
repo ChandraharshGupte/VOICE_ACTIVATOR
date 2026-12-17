@@ -1,0 +1,9 @@
+{
+  "selected_stage": "stage1_no_hard_negative",
+  "threshold": 0.8500000000000003,
+  "minimum_target_recall": 0.9,
+  "hard_negative_score": 0.55,
+  "smoothing_window": 3,
+  "required_consecutive_frames": 2,
+  "cooldown": 10
+}
